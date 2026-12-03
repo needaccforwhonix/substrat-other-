@@ -1,5 +1,7 @@
 # @substrat-run/adapter-sqlite
 
+## 0.234.1
+
 ## 0.234.0
 
 ### Patch Changes

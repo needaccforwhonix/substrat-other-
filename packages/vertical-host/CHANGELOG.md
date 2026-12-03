@@ -1,5 +1,7 @@
 # @substrat-run/vertical-host
 
+## 0.234.1
+
 ## 0.234.0
 
 ### Patch Changes

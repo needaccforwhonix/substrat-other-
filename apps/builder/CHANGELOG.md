@@ -1,5 +1,16 @@
 # @substrat-run/builder
 
+## 0.16.9
+
+### Patch Changes
+
+- Updated dependencies [9daa2a1]
+  - @substrat-run/control-plane-api@0.234.1
+  - @substrat-run/kernel@0.234.1
+  - @substrat-run/adapter-cloudflare@0.234.1
+  - @substrat-run/engine-assistant@0.2.0
+  - @substrat-run/engine-metering@0.8.0
+
 ## 0.16.8
 
 ### Patch Changes

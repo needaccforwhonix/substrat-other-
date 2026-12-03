@@ -1,5 +1,12 @@
 # @substrat-run/control-plane-api
 
+## 0.234.1
+
+### Patch Changes
+
+- 9daa2a1: Record whether a broker kick or the ordinary drain settled a sent `send-email` intent or a landed
+  `sweep-runs` intent in broker-live mode, and count both in the staff delivery-readiness read.
+
 ## 0.234.0
 
 ### Minor Changes

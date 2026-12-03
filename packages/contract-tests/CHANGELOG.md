@@ -1,5 +1,7 @@
 # @substrat-run/contract-tests
 
+## 0.234.1
+
 ## 0.234.0
 
 ### Patch Changes
